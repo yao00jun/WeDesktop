@@ -1,0 +1,43 @@
+# Build
+*.iml
+.kotlin
+.gradle
+**/build/
+!src/**/build/
+
+# IDE
+.idea
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config
+local.properties
+
+# AI tools
+.claude/
+.codebuddy/
+
+# Decompile/cache (hot-reload plugin extraction)
+org/
+
+# Native
+.externalNativeBuild
+.cxx
+
+# Xcode (macOS only)
+xcuserdata
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# Node
+node_modules/
+
+# Log
+*.log
